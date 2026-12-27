@@ -4,7 +4,7 @@ Orchestrates end-to-end ingestion of a regulatory corpus:
 
   1. Read JSONL source (each line: {id, text, source_id}).
   2. Chunk each document (`chunker.chunk_document`).
-  3. Embed each chunk in batches via the Atlas gateway `/v1/embeddings`.
+  3. Embed each chunk in batches via the Document Research gateway `/v1/embeddings`.
   4. Write chunks to Qdrant (doc_chunks) and Elasticsearch (doc_chunks) in parallel.
 
 Each step is fail-fast on error. The pipeline is idempotent if the index/collection

@@ -40,7 +40,7 @@ def chunk_text(
     Args:
         text:       Raw document text to split.
         source_id:  Opaque source document identifier (carried through to payload).
-        doc_id:     Internal Atlas document record ID.
+        doc_id:     Internal document record ID.
         chunk_size: Maximum number of characters per chunk (default 512).
         overlap:    Number of characters shared between consecutive chunks (default 64).
 

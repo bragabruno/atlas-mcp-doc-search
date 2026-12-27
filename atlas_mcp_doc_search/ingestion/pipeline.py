@@ -62,7 +62,7 @@ class IngestionPipeline:
         Args:
             text:      Raw document text.
             source_id: Opaque source identifier (e.g. Confluence page ID).
-            doc_id:    Internal Atlas document record ID.
+            doc_id:    Internal document record ID.
 
         Returns:
             The ordered list of ``ChunkRecord`` objects that were written.

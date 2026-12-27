@@ -1,4 +1,4 @@
-"""Atlas MCP doc-search server.
+"""Document Research MCP doc-search server.
 
 Exposes the ``doc_search`` tool via FastMCP / Streamable HTTP.
 Backend clients (ES, Qdrant, gateway embeddings) are injected via the
@@ -23,7 +23,7 @@ from atlas_mcp_doc_search.search_service import SearchService
 # port is reachable across the container boundary.
 mcp: FastMCP = FastMCP(
     "atlas-doc-search",
-    instructions="Hybrid BM25 + vector search over the Atlas document corpus.",
+    instructions="Hybrid BM25 + vector search over the Document Research corpus.",
     host=os.environ.get("FASTMCP_HOST", "127.0.0.1"),
     port=int(os.environ.get("FASTMCP_PORT", "8000")),
 )

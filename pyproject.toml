@@ -1,7 +1,7 @@
 [project]
 name = "atlas-mcp-doc-search"
 version = "0.1.0"
-description = "Atlas MCP doc-search server — hybrid BM25 + vector retrieval via RRF"
+description = "Document Research MCP doc-search server — hybrid BM25 + vector retrieval via RRF"
 requires-python = ">=3.12"
 dependencies = [
     "mcp==1.27.1",

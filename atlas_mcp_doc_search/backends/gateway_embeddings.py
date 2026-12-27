@@ -1,6 +1,6 @@
 """Gateway embeddings backend.
 
-Calls the Atlas gateway ``POST /v1/embeddings`` endpoint (OpenAI-compatible)
+Calls the Document Research gateway ``POST /v1/embeddings`` endpoint (OpenAI-compatible)
 to produce a dense query vector.
 """
 
@@ -18,7 +18,7 @@ _EMBED_MODEL = os.environ.get("ATLAS_EMBED_MODEL", "embed")
 
 
 class GatewayEmbeddingsClient:
-    """Implements EmbeddingsClient via the Atlas gateway /v1/embeddings API."""
+    """Implements EmbeddingsClient via the Document Research gateway /v1/embeddings API."""
 
     def __init__(self, client: httpx.AsyncClient, base_url: str, api_key: str) -> None:
         self._client = client

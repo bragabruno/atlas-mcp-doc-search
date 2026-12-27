@@ -14,7 +14,7 @@ flowchart TD
         QdrantClient["QdrantClient\nVector similarity search"]
     end
 
-    Gateway["Atlas Gateway\n/v1/embeddings"]
+    Gateway["Document Research Gateway\n/v1/embeddings"]
     Elasticsearch["Elasticsearch\ndoc_chunks index"]
     Qdrant["Qdrant\ncollection: doc_chunks"]
 
