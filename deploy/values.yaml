@@ -102,7 +102,7 @@ secrets:
   # User-assigned managed identity client-id used by the CSI provider.
   userAssignedIdentityID: ""
   objects:
-    # Atlas Gateway API key for embedding calls (/v1/embeddings).
+    # Document Research Gateway API key for embedding calls (/v1/embeddings).
     - objectName: gateway-api-key
       objectType: secret
     # Elasticsearch credentials (if auth is enabled).

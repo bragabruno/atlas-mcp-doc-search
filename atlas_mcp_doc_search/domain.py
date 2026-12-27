@@ -31,7 +31,7 @@ class ChunkRecord:
 
     Payload schema mirrors atlas-docs/03 § 3.1:
       source_id  — opaque source document identifier
-      doc_id     — internal Atlas document record ID
+      doc_id     — internal document record ID
       chunk_idx  — zero-based chunk position within the document
       text       — raw chunk text
       id         — stable deterministic ID (uuid5 of source_id + chunk_idx)

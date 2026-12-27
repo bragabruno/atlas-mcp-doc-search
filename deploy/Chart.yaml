@@ -1,8 +1,8 @@
 apiVersion: v2
 name: atlas-mcp-doc-search
 description: >-
-  Atlas MCP doc-search server — hybrid BM25 (Elasticsearch) + vector (Qdrant)
-  retrieval over the Atlas corpus, fused via RRF, exposed over FastMCP Streamable
+  Document Research MCP doc-search server — hybrid BM25 (Elasticsearch) + vector (Qdrant)
+  retrieval over the Document Research corpus, fused via RRF, exposed over FastMCP Streamable
   HTTP. Per atlas-docs/04 §4.2: probes, Key Vault CSI secrets, Workload Identity,
   Argo Rollouts canary, Ingress for HTTP-exposed MCP endpoint.
 type: application
@@ -14,7 +14,7 @@ kubeVersion: ">=1.27.0-0"
 sources:
   - https://github.com/atlas-platform/atlas-mcp-doc-search
 maintainers:
-  - name: Atlas Platform Engineering
+  - name: Document Research Platform Engineering
 keywords:
   - mcp
   - doc-search

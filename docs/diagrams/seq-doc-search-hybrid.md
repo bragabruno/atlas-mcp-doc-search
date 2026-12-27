@@ -7,7 +7,7 @@ sequenceDiagram
     participant Caller as "Caller (Agent / Gateway)"
     participant Server as "DocSearchTool (MCP Server)"
     participant Embedder as "EmbeddingsClient"
-    participant Gateway as "Atlas Gateway /v1/embeddings"
+    participant Gateway as "Document Research Gateway /v1/embeddings"
     participant ES as "ElasticsearchClient"
     participant Qdrant as "QdrantClient"
     participant Fuser as "HybridRetriever (RRF)"

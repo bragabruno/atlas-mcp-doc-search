@@ -1,6 +1,6 @@
-# atlas-mcp-doc-search
+# Document Research Search Server
 
-MCP server that exposes hybrid document search over the Atlas ingested corpus. Built with the official Python `mcp` SDK (FastMCP server interface, Streamable HTTP transport), Python 3.12 asyncio, and deployed as a standalone K8s service on AKS.
+MCP server that exposes hybrid document search over the Document Research ingested corpus. Built with the official Python `mcp` SDK (FastMCP server interface, Streamable HTTP transport), Python 3.12 asyncio, and deployed as a standalone K8s service on AKS.
 
 ## Tool Contract
 
@@ -28,7 +28,7 @@ doc_search(query: str, k: int = 8) -> {chunks: [{id, text, source_id, score}]}
 
 The server implements **HYBRID retrieval** — combining sparse (BM25) and dense (vector) signals and fusing them with Reciprocal Rank Fusion (RRF):
 
-1. **Query embedding** — the raw query string is sent to the Atlas gateway's `/v1/embeddings` endpoint to produce a dense vector.
+1. **Query embedding** — the raw query string is sent to the Document Research gateway's `/v1/embeddings` endpoint to produce a dense vector.
 2. **Parallel retrieval**
    - **Elasticsearch BM25** keyword search over the `doc_chunks` index.
    - **Qdrant** vector similarity search over collection `doc_chunks` (payload fields: `source_id`, `doc_id`, `chunk_idx`, `text`).
@@ -42,7 +42,7 @@ The server implements **HYBRID retrieval** — combining sparse (BM25) and dense
 | `mcp` (official Python SDK) | MCP server framework |
 | Elasticsearch | BM25 keyword retrieval over `doc_chunks` |
 | Qdrant | Dense vector retrieval over collection `doc_chunks` |
-| Atlas gateway `/v1/embeddings` | Query embedding generation |
+| Document Research gateway `/v1/embeddings` | Query embedding generation |
 
 ## Diagrams
 
